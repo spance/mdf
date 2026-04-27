@@ -141,7 +141,7 @@ Input (.md) → Preprocess → Transform → Render → Output
 ```
 
 ### Transform Stage
-- Uses `@preview/cmarker:0.1.7` to parse Markdown at Typst compile time
+- Uses `@preview/cmarker:0.1.8` to parse Markdown at Typst compile time
 - Uses `@preview/mitex:0.2.6` for LaTeX math rendering
 - `h1-level: 0` keeps heading levels within HTML h1-h6 range
 - Produces a `.mdf_wrap.typ` that cmarker renders inside Typst
@@ -157,7 +157,7 @@ Input (.md) → Preprocess → Transform → Render → Output
 - Avoids Typst warnings from listing unavailable fonts
 
 ### Typst Package Dependencies
-- `@preview/cmarker:0.1.7` — Markdown parser (pulldown-cmark via WASM)
+- `@preview/cmarker:0.1.8` — Markdown parser (pulldown-cmark via WASM)
 - `@preview/mitex:0.2.6` — LaTeX math rendering
 - Typst auto-downloads these on first compile
 

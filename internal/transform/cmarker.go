@@ -8,12 +8,12 @@ import (
 
 	"github.com/spance/mdf/internal/types"
 )
-const cmarkerTemplate = `#import "@preview/cmarker:0.1.7"
+const cmarkerTemplate = `#import "@preview/cmarker:0.1.8"
 #import "@preview/mitex:0.2.6": mitex
 #cmarker.render(
   read("%s"),
   h1-level: 0,
-  scope: (image: (path, alt: none) => image(path, alt: alt)),
+  scope: (image: (source, alt: none, format: auto) => image(source, alt: alt, format: format)),
   math: mitex,
 )
 `
