@@ -1,0 +1,24 @@
+# Build output
+mdf
+*.test
+
+# Temp files created by mdf pipeline
+.mdf_assets_*/
+.mdf_input.md
+.mdf_wrap.typ
+.mf_combined.typ
+combined.typ
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*~
+
+# Test output
+test-markdown.pdf
+test-markdown.html
